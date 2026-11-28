@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNC vs. NC State: Pre-Game Breakdown</title>
+<meta name="description" content="Position-by-position preview of UNC vs. NC State, Nov. 28, 2026, with the ACC's Thursday availability report.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --carolina: #7BAFD4; --navy: #0e2240; --navy2: #172f55; --ink: #14202f; --muted: #5b6878;
+  --state: #cc0000; --paper: #f4f6f9; --card: #ffffff; --line: #dde3ea; --amber: #e8a317;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; line-height: 1.6; }
+a { color: inherit; }
+
+/* hero */
+.hero { position: relative; color: #fff; overflow: hidden; background: var(--navy); }
+.hero::before { content: ''; position: absolute; inset: 0;
+  background: linear-gradient(105deg, rgba(123,175,212,.95) 0%, rgba(123,175,212,.55) 38%, rgba(14,34,64,0) 50%, rgba(204,0,0,.55) 62%, rgba(204,0,0,.95) 100%); }
+.hero::after { content: ''; position: absolute; inset: 0; background:
+  repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 2px, transparent 2px 60px); mix-blend-mode: overlay; }
+.hero-in { position: relative; z-index: 1; max-width: 1040px; margin: 0 auto; padding: 56px 24px 48px; text-align: center; }
+.eyebrow { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; font-weight: 600; opacity: .92; }
+.matchup { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; margin: 28px 0 8px; }
+.team .name { font-family: 'Anton', Impact, sans-serif; font-size: clamp(40px, 9vw, 92px); line-height: .95; text-transform: uppercase; letter-spacing: .01em; }
+.team .rec { font-size: 15px; font-weight: 600; margin-top: 8px; opacity: .95; }
+.team .rec small { display: block; font-weight: 500; opacity: .85; }
+.vs { font-family: 'Anton', Impact, sans-serif; font-size: clamp(22px, 4vw, 36px); background: #fff; color: var(--navy); width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; box-shadow: 0 6px 24px rgba(0,0,0,.35); }
+.title { font-family: 'Source Serif 4', Georgia, serif; font-size: clamp(18px, 2.4vw, 24px); margin: 18px 0 0; font-weight: 400; opacity: .96; }
+.chips { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
+.chip { background: rgba(14,34,64,.78); border: 1px solid rgba(255,255,255,.28); padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; backdrop-filter: blur(4px); }
+.chip b { color: var(--carolina); }
+
+/* nav */
+nav.top { position: sticky; top: 0; z-index: 20; background: rgba(14,34,64,.96); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(255,255,255,.12); }
+nav.top div { max-width: 1040px; margin: 0 auto; display: flex; gap: 4px; overflow-x: auto; padding: 8px 16px; scrollbar-width: none; }
+nav.top a { color: #cfe0ef; text-decoration: none; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
+nav.top a:hover { background: rgba(255,255,255,.1); }
+nav.top a.on { background: var(--carolina); color: var(--navy); }
+
+main { max-width: 1040px; margin: 0 auto; padding: 0 20px 60px; }
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 28px; margin-top: 28px; box-shadow: 0 1px 2px rgba(14,34,64,.04); }
+.panel h2.ph { font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: 30px; letter-spacing: .02em; text-transform: uppercase; margin: 0 0 4px; color: var(--navy); }
+.panel .sub { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+
+/* bars */
+.legend { display: flex; justify-content: space-between; font-weight: 700; font-size: 13px; letter-spacing: .08em; margin-bottom: 10px; }
+.legend .u { color: #3f86b5; } .legend .n { color: var(--state); }
+.row { margin: 14px 0; }
+.lbl { text-align: center; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+.lbl em { font-style: normal; font-weight: 500; opacity: .75; font-size: 11px; margin-left: 4px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.side { display: flex; align-items: center; gap: 8px; height: 26px; }
+.side.left { flex-direction: row; justify-content: flex-end; }
+.side.left i { order: 2; }
+.side i { display: block; height: 14px; border-radius: 7px; transition: width .5s ease; }
+.side.left i { background: var(--carolina); }
+.side.right i { background: #e06666; }
+.side .v { font-weight: 700; font-size: 14px; min-width: 44px; }
+.side.left .v { text-align: right; }
+.side.win .v { color: var(--ink); }
+.side:not(.win) i { opacity: .55; }
+.toggle { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; font-size: 12px; color: var(--muted); }
+.toggle button { font: inherit; font-weight: 600; font-size: 13px; padding: 7px 14px; border-radius: 999px; border: 1.5px solid var(--navy); background: #fff; color: var(--navy); cursor: pointer; }
+.toggle button[aria-pressed="true"] { background: var(--navy); color: #fff; }
+
+/* scorecard */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+.card { border: 1px solid var(--line); border-radius: 14px; padding: 16px; background: #fff; border-top: 4px solid var(--line); }
+.card.unc { border-top-color: var(--carolina); } .card.ncsu { border-top-color: var(--state); } .card.even { border-top-color: #9aa6b4; }
+.cardtop { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.card h4 { margin: 0; font-size: 15px; }
+.badge { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+.badge.unc { background: #dcecf8; color: #1f5f8a; } .badge.ncsu { background: #fbe0e0; color: #a30000; } .badge.even { background: #e8ecf1; color: #4b5866; }
+.card p { margin: 8px 0 0; font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+
+/* injuries */
+.inj { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.inj-col { border-radius: 14px; padding: 18px; border: 1px solid var(--line); }
+.inj-col.unc { background: linear-gradient(180deg, #eaf3fa, #fff 60%); }
+.inj-col.ncsu { background: linear-gradient(180deg, #fdeeee, #fff 60%); }
+.inj-col h3 { margin: 0 0 6px; font-size: 18px; }
+.inj-col h3 small { display: block; font-size: 12px; font-weight: 500; color: var(--muted); margin-top: 2px; }
+.inj-col h4 { margin: 14px 0 6px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.inj ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.inj li { font-size: 12.5px; font-weight: 600; padding: 4px 10px; border-radius: 8px; }
+.inj li.out { background: #fff; border: 1px solid #e3a3a3; color: #8f1d1d; }
+.inj li.q { background: #fff6df; border: 1px solid #efd08a; color: #7a5600; }
+.fine { font-size: 12px; color: var(--muted); margin: 12px 0 0; }
+
+/* article */
+article { margin-top: 12px; }
+article section { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 30px 34px; margin-top: 22px; }
+.sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 14px; border-bottom: 2px solid var(--carolina); padding-bottom: 10px; }
+.sec-head .num { font-family: 'Anton', Impact, sans-serif; font-size: 22px; color: var(--carolina); }
+.sec-head h2 { margin: 0; font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: clamp(24px, 3.4vw, 34px); text-transform: uppercase; letter-spacing: .02em; color: var(--navy); }
+article p { font-family: 'Source Serif 4', Georgia, serif; font-size: 18px; line-height: 1.7; margin: 0 0 1.05em; max-width: 68ch; }
+.tablewrap { overflow-x: auto; margin: 6px 0 18px; }
+table { border-collapse: collapse; width: 100%; max-width: 640px; font-size: 15px; }
+th { text-align: left; background: var(--navy); color: #fff; padding: 10px 14px; font-weight: 600; }
+th:nth-child(2) { background: #3f86b5; } th:nth-child(3) { background: var(--state); }
+td { padding: 10px 14px; border-bottom: 1px solid var(--line); }
+tr:nth-child(even) td { background: #f7f9fb; }
+
+/* prediction */
+section.pick { background: linear-gradient(135deg, #0e2240, #172f55); color: #fff; border: none; }
+section.pick .sec-head h2 { color: #fff; }
+section.pick .sec-head { border-bottom-color: rgba(255,255,255,.3); }
+section.pick p { color: #e6eef7; }
+.scoreboard { display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px; align-items: center; margin: 10px 0 14px; }
+.sb-team { border-radius: 16px; padding: 18px; text-align: center; }
+.sb-team span { display: block; font-weight: 700; letter-spacing: .14em; font-size: 13px; }
+.sb-team b { font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: clamp(64px, 14vw, 120px); line-height: 1; }
+.sb-team.unc { background: var(--carolina); color: var(--navy); }
+.sb-team.ncsu { background: var(--state); color: #fff; }
+.sb-mid { text-align: center; font-weight: 700; letter-spacing: .12em; font-size: 12px; opacity: .9; }
+.sb-mid small { font-weight: 500; letter-spacing: .06em; }
+.betline { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 22px; }
+.betline span { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.22); padding: 6px 14px; border-radius: 999px; font-size: 13px; }
+.betline b { color: var(--carolina); }
+
+.sources ul { columns: 2; column-gap: 28px; padding-left: 18px; font-size: 13.5px; }
+.sources li { margin-bottom: 6px; break-inside: avoid; }
+footer { text-align: center; color: var(--muted); font-size: 12.5px; padding: 8px 20px 50px; }
+@media (max-width: 720px) {
+  .matchup { grid-template-columns: 1fr; } .vs { margin: 0 auto; }
+  .inj { grid-template-columns: 1fr; }
+  article section { padding: 22px 18px; }
+  article p { font-size: 17px; }
+  .sources ul { columns: 1; }
+  .panel { padding: 20px 16px; }
+  .pair { gap: 4px; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="eyebrow">ACC Football &middot; Saturday, Nov. 28 &middot; 12:00 PM ET &middot; Kenan Stadium &middot; ACC Network</div>
+    <div class="matchup">
+      <div class="team"><div class="name">North Carolina</div><div class="rec">5-6 (2-5 ACC)<small>Bill Belichick, year two</small></div></div>
+      <div class="vs">VS</div>
+      <div class="team"><div class="name">NC State</div><div class="rec">5-6 (3-5 ACC)<small>Todd Goebbel, interim</small></div></div>
+    </div>
+    <p class="title">A bowl bid, a five-game streak and a short list of healthy bodies. The full pre-game breakdown, updated for Thursday's ACC report.</p>
+    <div class="chips">
+      <span class="chip">Line <b>UNC -5.5</b></span>
+      <span class="chip">Total <b>53.5</b></span>
+      <span class="chip">Moneyline <b>UNC -205 / NCSU +168</b></span>
+      <span class="chip">Series <b>UNC 68-41-6</b></span>
+      <span class="chip">Streak <b>NC State 5</b></span>
+    </div>
+  </div>
+</header>
+<nav class="top"><div><a href="#availability" data-s="availability">Injuries</a><a href="#the-setup" data-s="the-setup">Setup</a><a href="#north-carolina-the-team" data-s="north-carolina-the-team">UNC</a><a href="#nc-state-the-team" data-s="nc-state-the-team">NC State</a><a href="#quarterbacks" data-s="quarterbacks">QB</a><a href="#running-backs" data-s="running-backs">RB</a><a href="#receivers-and-tight-ends" data-s="receivers-and-tight-ends">WR/TE</a><a href="#offensive-lines" data-s="offensive-lines">OL</a><a href="#defensive-lines" data-s="defensive-lines">DL</a><a href="#linebackers" data-s="linebackers">LB</a><a href="#secondaries" data-s="secondaries">DB</a><a href="#special-teams" data-s="special-teams">ST</a><a href="#where-unc-should-target" data-s="where-unc-should-target">Attack</a><a href="#where-unc-should-be-concerned" data-s="where-unc-should-be-concerned">Worry</a><a href="#how-i-think-the-game-breaks-down" data-s="how-i-think-the-game-breaks-down">Game flow</a><a href="#prediction-unc-30-nc-state-28" data-s="prediction-unc-30-nc-state-28">Pick</a></div></nav>
+
+<main>
+  <div class="panel" id="numbers">
+    <h2 class="ph">By the numbers</h2>
+    <p class="sub">Season averages through 11 games. Lighter bar means the weaker side in that row.</p>
+    <div class="legend"><span class="u">NORTH CAROLINA</span><span class="n">NC STATE</span></div>
+    <div class="toggle"><button id="tg" aria-pressed="false">Show FBS-only scoring</button><span>(drops UNC's game vs. East Tennessee State and State's vs. Richmond; my math)</span></div><div class="row pts" data-kind="for">
+  <div class="lbl">Points scored per game</div>
+  <div class="pair">
+    <div class="side left"><span class="v" id="pf-u">25.6</span><i id="pf-ub" style="width:88.3%"></i></div>
+    <div class="side right win"><i id="pf-nb" style="width:100%"></i><span class="v" id="pf-n">29.0</span></div>
+  </div>
+</div>
+<div class="row pts" data-kind="against">
+  <div class="lbl">Points allowed per game <em>lower is better</em></div>
+  <div class="pair">
+    <div class="side left win"><span class="v" id="pa-u">23.8</span><i id="pa-ub" style="width:89.8%"></i></div>
+    <div class="side right"><i id="pa-nb" style="width:100%"></i><span class="v" id="pa-n">26.5</span></div>
+  </div>
+</div><div class="row">
+  <div class="lbl">Total offense (yds/g)</div>
+  <div class="pair">
+    <div class="side left "><span class="v">368.3</span><i style="width:92.9%"></i></div>
+    <div class="side right win"><i style="width:100.0%"></i><span class="v">396.4</span></div>
+  </div>
+</div><div class="row">
+  <div class="lbl">Rushing offense (yds/g)</div>
+  <div class="pair">
+    <div class="side left "><span class="v">124.5</span><i style="width:81.6%"></i></div>
+    <div class="side right win"><i style="width:100.0%"></i><span class="v">152.5</span></div>
+  </div>
+</div><div class="row">
+  <div class="lbl">Passing offense (yds/g)</div>
+  <div class="pair">
+    <div class="side left "><span class="v">243.8</span><i style="width:100.0%"></i></div>
+    <div class="side right win"><i style="width:100.0%"></i><span class="v">243.9</span></div>
+  </div>
+</div><div class="row">
+  <div class="lbl">Rushing defense allowed (yds/g) <em>lower is better</em></div>
+  <div class="pair">
+    <div class="side left "><span class="v">151.2</span><i style="width:100.0%"></i></div>
+    <div class="side right win"><i style="width:90.3%"></i><span class="v">136.5</span></div>
+  </div>
+</div><div class="row">
+  <div class="lbl">Passing defense allowed (yds/g) <em>lower is better</em></div>
+  <div class="pair">
+    <div class="side left win"><span class="v">226.9</span><i style="width:96.7%"></i></div>
+    <div class="side right "><i style="width:100.0%"></i><span class="v">234.7</span></div>
+  </div>
+</div><div class="row">
+  <div class="lbl">Sacks allowed (season) <em>lower is better</em></div>
+  <div class="pair">
+    <div class="side left "><span class="v">27</span><i style="width:100.0%"></i></div>
+    <div class="side right win"><i style="width:77.8%"></i><span class="v">21</span></div>
+  </div>
+</div><div class="row">
+  <div class="lbl">Penalty yards per game <em>lower is better</em></div>
+  <div class="pair">
+    <div class="side left win"><span class="v">40.5</span><i style="width:82.2%"></i></div>
+    <div class="side right "><i style="width:100.0%"></i><span class="v">49.3</span></div>
+  </div>
+</div>
+  </div>
+
+  <div class="panel" id="scorecard">
+    <h2 class="ph">Position-group scorecard</h2>
+    <p class="sub">Who has the edge after Thursday's report, assuming the questionable players on both sides play.</p>
+    <div class="cards"><div class="card unc"><div class="cardtop"><h4>Quarterbacks</h4><span class="badge unc">UNC, slight</span></div><p>Edwards: 188 of 287, 18 TD, 6 INT. Bailey: 209 of 331, 17 TD, 5 INT, but he protects the ball better. Burgess had 460 total yards at Virginia.</p></div><div class="card unc"><div class="cardtop"><h4>Running backs</h4><span class="badge unc">UNC</span></div><p>Hall 5.6 a carry, Gause 4.1. Scott, State&#x27;s best back, is out.</p></div><div class="card unc"><div class="cardtop"><h4>Receivers / TE</h4><span class="badge unc">UNC</span></div><p>Shipp: 66 for 852. State is without Keenan Jackson and two tight ends.</p></div><div class="card unc"><div class="cardtop"><h4>Offensive line</h4><span class="badge unc">UNC, slight</span></div><p>State is missing Mugharbil and Sowells. Hall is questionable for UNC.</p></div><div class="card ncsu"><div class="cardtop"><h4>Defensive line</h4><span class="badge ncsu">State</span></div><p>UNC has five linemen out. Lewis has 7.5 sacks, but State is better against the run.</p></div><div class="card even"><div class="cardtop"><h4>Linebackers</h4><span class="badge even">Even</span></div><p>McDonald 108 tackles, Aguirre 91. Both teams are down an inside backer.</p></div><div class="card unc"><div class="cardtop"><h4>Secondary</h4><span class="badge unc">UNC</span></div><p>Smith has 3 INT. State is without two safeties and its nickel.</p></div><div class="card ncsu"><div class="cardtop"><h4>Special teams</h4><span class="badge ncsu">State</span></div><p>Vinesett: 69 points. UNC punter Horvath is out.</p></div></div>
+  </div>
+
+  <div class="panel" id="availability">
+    <h2 class="ph">Thursday availability report</h2>
+    <p class="sub">Edwards is new to the questionable list. Scott moved from questionable to out.</p>
+    
+<div class="inj">
+  <div class="inj-col unc">
+    <h3>North Carolina <small>11 out · 5 questionable</small></h3>
+    <h4>Out</h4><ul><li class="out">DB #3 Ade Willie</li><li class="out">DB #6 Tre Miller</li><li class="out">LB #8 Jonathan Agumadu</li><li class="out">DL #9 Melkart Abou Jaoude</li><li class="out">DL #14 Tarvorise Brown</li><li class="out">DL #25 Joseph Mupoyi</li><li class="out">DL #56 Viliami Moala</li><li class="out">OL #67 Dujuan Davis</li><li class="out">WR #82 Keeyun Chapman</li><li class="out">DL #88 Vodney Cleveland</li><li class="out">P #93 Jacob Horvath</li></ul>
+    <h4>Questionable</h4><ul><li class="q">DB #1 Greg Smith</li><li class="q">QB #9 Billy Edwards Jr.</li><li class="q">TE #45 Jelani Thurman</li><li class="q">OL #66 Jordan Hall</li><li class="q">TE #87 Carson Sneed</li></ul>
+  </div>
+  <div class="inj-col ncsu">
+    <h3>NC State <small>12 out · 1 questionable</small></h3>
+    <h4>Out</h4><ul><li class="out">RB #1 Jayden &quot;Duke&quot; Scott</li><li class="out">S #2 Ronnie Royal III</li><li class="out">S #3 Tristan Teasdell</li><li class="out">TE #4 Vander Ploog</li><li class="out">NCK #8 Isaiah Crowell</li><li class="out">WR #8 Keenan Jackson</li><li class="out">ILB #15 A.J. Richardson</li><li class="out">OL #71 Yousef Mugharbil</li><li class="out">OL #72 Spike Sowells Jr.</li><li class="out">TE #87 Ian Flynt</li><li class="out">DE #92 Chase Bond</li><li class="out">DL #99 A.J. Prim</li></ul>
+    <h4>Questionable</h4><ul><li class="q">OL #64 Rico Jackson</li></ul>
+  </div>
+</div>
+<p class="fine">ACC Thursday update, posted Nov. 26 at 8 p.m. ET. Statuses carry no reasons. A game-day report follows Saturday morning.</p>
+
+  </div>
+
+  <article>
+<section id="the-setup" class=""><div class="sec-head"><span class="num">01</span><h2>The setup</h2></div><p>North Carolina plays NC State on Saturday at noon ET at Kenan Stadium, on the ACC Network. Both teams are 5-6. The winner gets its sixth win and a bowl game, and the loser goes home at 5-7.</p><p>FanDuel has UNC at -5.5 with a total of 53.5. The moneyline is UNC -205, NC State +168, which works out to about a 64 percent chance for Carolina once the book's margin is stripped out, and an implied score of roughly 29.5 to 24. Pack Insider reported that the line opened at UNC -1.5 and moved four points in a matter of hours.</p><p>The series history is why that surprised some people. UNC leads 68-41-6 all time, but NC State has won five straight, eight of the last ten and 14 of the last 19. The Tar Heels last beat the Wolfpack in 2020, 48-21, in a stadium with almost no fans because of COVID, and that is their only home win in the series since 2012. Last year in Raleigh State won 42-19, and Will Wilson ran for four touchdowns on 54 yards.</p><p>Both programs are in flux. Bill Belichick went 4-8 last year and is 5-6 now, which makes him 9-14 overall, and a loss gives UNC back-to-back losing seasons. NC State fired Dave Doeren on Oct. 24, after a 31-28 loss at Stanford. Todd Goebbel has been the interim coach since and is 2-2. Philip Rivers has been named the next head coach but won't be on the sideline.</p><p>This version includes the ACC's Thursday availability report, posted at 8 p.m. ET. It lists statuses without reasons, and a game-day report comes out Saturday morning. I'm treating the questionable players on both sides as likely to play. The ACC defines questionable as a 50 percent chance, so that is an assumption. The numbers are as published through Nov. 24, and anything I worked out myself from those totals is labeled in the text.</p></section>
+<section id="north-carolina-the-team" class=""><div class="sec-head"><span class="num">02</span><h2>North Carolina: the team</h2></div><p>UNC's season has had one shape: a decent start, a defense that keeps games close, and an offense that can't finish. The Tar Heels beat TCU 15-10 in Dublin and East Tennessee State 35-3, then lost 28-20 at Clemson and 37-26 to third-ranked Notre Dame. Back-to-back road wins followed at Pitt (21-17, over a 5-0 team ranked 25th) and at Duke (24-20). Then came two one-score home losses, 31-30 to Syracuse and 38-35 to top-ranked Miami. A 38-21 win at UConn made it 5-4, and since then the Tar Heels have lost 16-14 to Louisville and 41-24 at Virginia.</p><p>The totals look like a 5-6 team. UNC scores 25.6 points a game, 86th nationally by Sports Reference's count, and allows 23.8, 63rd. That is 282 points for and 262 against over 11 games, a plus-20 margin. Sports Reference's simple rating system has them 41st at 6.24 against the 21st-hardest schedule. Take out East Tennessee State and the Tar Heels have scored 247 and allowed 259 against ten FBS opponents, a minus-12.</p><p>Bobby Petrino's offense is listed as veer-and-shoot, and he has talked all year about running the ball first. The yardage doesn't show it: 124.5 rushing yards a game, 113th per ESPN, against 243.8 passing yards, 74th. Total offense is 368.3. Carolina has scored 30 only twice against a power-conference opponent, Syracuse and Miami, and lost both games.</p><p>The defense runs a multiple 4-2-5, and Brian Belichick calls it. He called the first two games while Steve Belichick was on medical leave and kept the job when Steve resigned in September as UNC closed an internal investigation. General manager Michael Lombardi has also left. The unit allows 378.1 yards a game, 226.9 passing and 151.2 rushing. It has been good against conventional offenses and poor against explosive ones. Miami, Notre Dame and Syracuse all beat it with creative attacks, a pattern SI's UNC writer pointed out before the Virginia game. Louisville got only 302 yards at Kenan on Nov. 14.</p><p>The margins tell the rest. Carolina has three losses by three points or fewer (Syracuse by one, Louisville by two, Miami by three) and has been outscored 87-68 in the fourth quarter. Its turnover margin is minus-five and its line has allowed 27 sacks. In its favor, UNC gives up the fewest penalty yards in the ACC, 40.5 a game. The Louisville game ended in a brawl that cost safety Greg Smith III the first half at Virginia.</p></section>
+<section id="nc-state-the-team" class=""><div class="sec-head"><span class="num">03</span><h2>NC State: the team</h2></div><p>NC State's year has been messier. It opened with an 8-34 loss at Virginia, in a game that was supposed to be played in Rio de Janeiro, then beat FCS Richmond 73-0 and set program records for rushing yards (428) and total yards (734). A week later it lost 35-31 at Vanderbilt after the Commodores recovered a loose ball in the end zone while State was trying to run out the clock. The play started when CJ Bailey got hit as he took a knee. State then beat Appalachian State 41-31 and Louisville 31-28, lost 38-14 to Wake Forest and lost 31-28 at Stanford.</p><p>Athletic director Boo Corrigan fired Doeren on Oct. 24, the first midseason firing in program history. General manager Andy Vaughn and defensive coordinator D.J. Eliot went with him. Goebbel, the running backs coach and special teams coordinator, took over as interim coach, and Charlton Warren took over the defensive calls. Since then State has beaten Cal 31-10, lost 41-3 at home to Duke, lost 34-31 to Syracuse after the Orange scored 21 in the fourth quarter, and won 28-10 at Florida State on Nov. 21. That makes Goebbel 2-2, and those four games look like the other seven.</p><p>NC State scores 29.0 points a game and allows 26.5, which is 319 for and 292 against over 11 games, a plus-27 margin. Take out the Richmond game and it is 246 for and 292 against in ten, a minus-46, or 24.6 scored and 29.2 allowed per game. Total offense is 396.4 yards a game (243.9 passing, 152.5 rushing) and total defense is 371.2 (234.7 passing, 136.5 rushing). Kurt Roper runs a power spread, and the defense is a multiple 3-4.</p><p>The defense is where it has gone wrong. State has given up 30 or more points seven times in 11 games and is 1-6 in them, the win being the App State shootout. It is good on third down, with opponents converting 52 of 147 (35.4 percent), but it hasn't protected leads. State has been outscored 86-68 in the fourth quarter and has lost three games by four points or fewer: Vanderbilt by four, Stanford by three, Syracuse by three. Its turnover margin is minus-three and its offensive line has allowed 21 sacks. The Wolfpack is almost as clean as UNC, with 49.3 penalty yards a game, second-fewest in the ACC.</p><p>The two teams share four opponents, which gives a rough read on where they stand.</p><div class="tablewrap"><table><thead><tr><th>Opponent</th><th>UNC</th><th>NC State</th></tr></thead><tbody><tr><td>Virginia (both on the road)</td><td>L 24-41</td><td>L 8-34</td></tr><tr><td>Louisville (both at home)</td><td>L 14-16</td><td>W 31-28</td></tr><tr><td>Syracuse (both at home)</td><td>L 30-31</td><td>L 31-34</td></tr><tr><td>Duke</td><td>W 24-20 (away)</td><td>L 3-41 (home)</td></tr></tbody></table></div><p>Against those four, UNC's combined margin is minus-16 and State's is minus-64. It's a crude comparison. State's Virginia game was the season opener under Doeren, two of the four games came under Goebbel, and the Duke loss may say more about one bad day than about the team. It still points the same direction as the line.</p></section>
+<section id="quarterbacks" class=""><div class="sec-head"><span class="num">04</span><h2>Quarterbacks</h2></div><p>Carolina's quarterback situation is the biggest question in the game. Billy Edwards Jr., the sixth-year senior and Wisconsin transfer, held the job through the first ten games. He has completed 188 of 287 passes (65.5 percent) for 2,247 yards, 18 touchdowns and six interceptions, 7.8 yards an attempt. At Louisville he was 10 of 14 for 120 yards when he took a hard hit on a blitz on the first drive of the second half. T.J. Capers got the sack, and Edwards didn't come back.</p><p>Edwards was not on Wednesday's ACC report. He is on Thursday's, listed questionable. That reads like a player who is improving but isn't all the way there, and Belichick has called his status day to day since the Louisville game. I'm assuming he's available. Whether he starts is a separate question, and the case for Burgess is strong.</p><p>Travis Burgess is a true freshman and a former four-star recruit. He made his first start at Virginia and put up 460 yards of total offense, 354 passing and 106 rushing, with two touchdowns. He was the first ACC quarterback this season to throw for 200 and run for 100 in the same game, and his passing total was the most by a UNC quarterback since Jacoby Criswell threw for 475 against James Madison in 2024. Carolina gained 581 yards, a season high, and still lost 41-24. In relief against Louisville he played 27 snaps by Pro Football Focus's count, got the Tar Heels within 16-14, then threw the fourth-down interception to Jabari Mack with 58 seconds left that ended the game. Miles O'Neill, the Texas A&amp;M transfer, is the third quarterback.</p><p>Belichick has said the offense stays largely the same with Burgess. The difference is the quarterback run game, which UNC didn't have with Edwards and which gives Petrino's scheme something it lacked. The risk is that Burgess has two appearances and Saturday would be his first start at Kenan. If I had to pick, I'd say Burgess starts and Edwards backs him up. That's a lean, not information.</p><p>Bailey is the more careful quarterback. The junior has completed 209 of 331 (63.1 percent) for 2,581 yards, 17 touchdowns and five interceptions, with three rushing touchdowns. He averages 7.8 yards an attempt, the same as Edwards, and he protects the ball better: one interception per 66 attempts to Edwards' one per 48. He has had bad days, including 12 of 23 for 84 yards and an interception in the opener at Virginia, and the knee-down fumble at Vanderbilt. His best game of the year was last Saturday, 292 yards and three touchdowns with no interceptions at Florida State.</p><p>He also plays well against Carolina. In two career games against UNC he has completed 70 percent of his passes for 443 yards, four touchdowns and one interception, and carried 22 times for 119 yards. State won both. Belichick's read this week was that Bailey manages the game well, throws on the run and has real skill.</p><p>Wilson, the change-of-pace quarterback who ran for four touchdowns in this game last year, is not on the report. He has eight touchdowns on 46 carries this season, nearly all in short yardage.</p><p>I give Carolina a slight edge at quarterback. Bailey protects the ball better and has beaten UNC twice, but Edwards has the better completion percentage (65.5 to 63.1), the better touchdown rate (6.3 percent to Bailey's 5.1) and the same yards per attempt, and Burgess's 460-yard game at Virginia gives UNC a look State has barely seen on tape. The caveat is health: Edwards is the quarterback most likely to be a game-day decision.</p></section>
+<section id="running-backs" class=""><div class="sec-head"><span class="num">05</span><h2>Running backs</h2></div><p>Carolina rotates three backs and hasn't picked a lead. Benjamin Hall is the leading rusher with 481 yards on 86 carries, 5.6 a carry, and he scored twice against Louisville. Demon June, who ran for 464 yards at 5.5 a carry as a true freshman last year, leads the team in scoring with nine touchdowns and 54 points. Jaylen McGill, a true sophomore, is the third, and SI's UNC writer has argued he should be the workhorse because of his speed, balance and hands.</p><p>The group is efficient per carry and thin in total. Sports Reference had the Tar Heels at 114.2 rushing yards a game and 3.7 a carry through ten games. The team average is now 124.5, 113th nationally, which implies about 227 rushing yards at Virginia (581 total minus Burgess's 354 passing), and a good share of that was the quarterback. Petrino said all through camp that he wanted the offense built around the run. For most of the year it hasn't been.</p><p>NC State loses its best runner. Jayden "Duke" Scott, who has 504 yards and five touchdowns, was hurt at Florida State and moved from questionable to out on Thursday's report. Davion Gause, who played at UNC last year before transferring, is now the lead back. He has 536 yards on 132 carries, 4.1 a carry, and three touchdowns, and he had 69 yards on 21 carries against Louisville plus three catches for 45. Freshman Dylan McCoy had 73 yards on four carries against Richmond, one of them a 51-yard touchdown, but he's the only other back I have a number for.</p><p>State's 152.5 rushing yards a game is padded by the 428 it ran for against Richmond. Without that game it's about 125 a game over ten, almost the same as Carolina's 124.5. Without Scott, more of the load goes to Gause and to Wilson in short yardage, and Bailey will keep running when plays break down.</p><p>With Scott out, I give Carolina the edge at running back. Hall is more efficient, 5.6 a carry to Gause's 4.1, and Carolina has three backs to State's one proven one. But Gause is going to see a lot of carries against a front that is down five linemen, and that is probably State's best way to score.</p></section>
+<section id="receivers-and-tight-ends" class=""><div class="sec-head"><span class="num">06</span><h2>Receivers and tight ends</h2></div><p>Jordan Shipp is the one established receiver Carolina has, and he's been good: 66 catches for 852 yards and four touchdowns, fourth in the ACC in receptions, 12.9 a catch and 77.5 a game. He's also one of the few players left from the 2024 team that brawled with State after the Wolfpack planted a flag on the Kenan Stadium logo. This week he said everybody knows what rivalry week means, and called it hate.</p><p>The rest of the room came through the portal. Trech Kekahuna (Wisconsin) and Mason Humphrey (Lehigh) are at receiver, and the tight ends include Ohio State's Jelani Thurman, who had four catches for 94 yards in the TCU opener, and Colorado State's Jaxxon Warren. I don't have reliable 2026 numbers for them. On the report, Thurman and tight end Carson Sneed are questionable and receiver Keeyun Chapman is out. The offense throws for 243.8 yards a game, 74th nationally, and Burgess threw for 354 at Virginia.</p><p>State's top receiver is out. Keenan Jackson has 34 catches for 529 yards and six touchdowns, 15.6 a catch, and he isn't playing. Tight ends Vander Ploog and Ian Flynt are out too. State throws for 243.9 a game, level with UNC, but a lot of that went through players who won't be on the field.</p><p>Carolina allows 226.9 passing yards a game, and through ten games opponents were completing 64.4 percent of their throws at 6.5 yards an attempt. State allows 234.7. Neither secondary has been good.</p><p>Carolina has the clear edge here. Shipp is healthy, Jackson isn't, and Bailey will be throwing to whoever is left.</p></section>
+<section id="offensive-lines" class=""><div class="sec-head"><span class="num">07</span><h2>Offensive lines</h2></div><p>The offensive line was the worst part of last year's 4-8 team, which finished 126th nationally in scoring, and the staff rebuilt it through the portal. The projected starters are Jordan Hall at left tackle and Arkansas transfer Jac'Qawn McRoy at right tackle, both listed around 6-foot-8 and 330 pounds or more, with Andrew Threatt (Charleston Southern) and Aidan Banfield at guard. Hall is questionable on the report and reserve lineman Dujuan Davis is out. I'm assuming Hall plays. I couldn't confirm the other starters from a game-week source, so the rest is the preseason projection.</p><p>The results have been mixed. UNC has allowed 27 sacks in 11 games, 2.5 a game, and Edwards left the Louisville game after a blitz got through. The line is disciplined, with the fewest penalty yards in the ACC at 40.5 a game. It hasn't been a dominant run-blocking group, 3.7 a carry through ten games. Carolina gained 581 yards at Virginia, though a lot of that came from Burgess's legs, and I don't have the sack count.</p><p>State has allowed 21 sacks, 1.9 a game, but injuries on that line have been constant. SI reported on Oct. 30 that the number of State players ruled out for the week had passed ten, with the line singled out. This week Yousef Mugharbil and Spike Sowells Jr., a starter last year, are out and Rico Jackson is questionable. Since the coaching change State has scored 31 against Cal, 31 against Syracuse and 28 at Florida State, and three against Duke.</p><p>Pass protection runs both ways. State's leading sack man, Elijah Satchell, has five. UNC's, Xavier Lewis, has 7.5, and Jaylen Harvey is an explosive edge rusher too. If Carolina wants to get Bailey out of rhythm, State's line is the place to start.</p><p>I'd give UNC a slight edge if Hall plays. State is missing two linemen and has a third questionable, and Carolina is missing one reserve.</p></section>
+<section id="defensive-lines" class=""><div class="sec-head"><span class="num">08</span><h2>Defensive lines</h2></div><p>Carolina's line has been gutted. Five defensive linemen are out: Melkart Abou Jaoude, who had 10.5 sacks and 47 tackles last year and was called arguably the best defender on the roster by SI, plus Tarvorise Brown, Joseph Mupoyi, Viliami Moala and Vodney Cleveland. That leaves Xavier Lewis, the tackle with a team-high 7.5 sacks for 51 yards, Penn State transfer Jaylen Harvey, whom SI called the team's most explosive rusher, Richmond transfer Donovan Hoilette Jr., freshman Calvin Thomas and Leroy Jackson. The report doesn't give reasons, and some of these players may have been out for weeks. Lewis was at the center of the post-game scrum with Louisville: his shoving match with lineman Johnnie Brown III after the final kneel-down set off the brawl. Smith is the only suspension I found reported.</p><p>The run defense gives up 151.2 yards a game, and through ten games it allowed 4.0 a carry on 37.2 attempts a game. The 151.2 average implies Virginia ran for about 167 yards, and SI's worry before that game was gap discipline against read plays. Bailey and Wilson will test the same thing Saturday.</p><p>State's 3-4 has been better against the run, 136.5 yards a game, about 15 fewer than UNC, and opponents convert just 35.4 percent on third down. It doesn't rush the passer as well. Satchell's five sacks lead the team, and I don't have a team total. End Chase Bond and lineman A.J. Prim are out this week. With Eliot gone and Warren calling the defense for only four games, earlier tendencies don't tell you much.</p><p>Carolina's pass rush is still better on paper, since Lewis has 7.5. State's run defense is better, and Carolina's thin front makes that gap bigger. A mobile Burgess takes some of the heat off against a 3-4, and a mobile Bailey does the same to a Carolina front that has struggled with option-style quarterbacks.</p></section>
+<section id="linebackers" class=""><div class="sec-head"><span class="num">09</span><h2>Linebackers</h2></div><p>This is the best individual matchup in the game. Three of the ACC's four leading tacklers play in it. Derek McDonald, a 6-foot-4, 230-pound Syracuse transfer, leads the conference with 108 tackles, 43 of them solo, about 9.8 a game over 11 games. Carolina's Peyton Seelmann, a Richmond transfer, is fourth with 90. State's Popo Aguirre is third with 91 tackles, 40 solo and 4.5 for loss, and his 9.1 a game is second in the ACC because he has played one fewer game. Timir Hickman-Collins also plays linebacker for the Tar Heels. UNC's Jonathan Agumadu and State's A.J. Richardson, an inside linebacker, are out.</p><p>Big tackle totals cut both ways. They show players who find the ball, and they show how often blockers and ballcarriers reach the second level. McDonald and Seelmann have 198 tackles between them on a defense allowing 151.2 rushing yards and 4.0 a carry. Aguirre plays behind a front that allows 136.5. The number that would separate them is tackles for loss, and the only one I have is Aguirre's 4.5.</p><p>What they have to handle matters more. State gets extra yards from Bailey's legs, 119 on 22 carries against UNC in two career games, and from Wilson in short yardage. Carolina's linebackers need to keep Bailey in the pocket on third down and stay disciplined on read plays. For State, Burgess ran for 106 at Virginia and brings a threat Carolina didn't have in its first ten games. Whichever group handles the quarterback run better has the edge on early downs.</p><p>I'd call it even.</p></section>
+<section id="secondaries" class=""><div class="sec-head"><span class="num">10</span><h2>Secondaries</h2></div><p>Greg Smith III is Carolina's best defensive back, and his three interceptions lead the team. The ACC suspended him for the first half at Virginia for his part in the Louisville brawl, and he's listed questionable this week. I'm assuming he plays. Without him at Virginia the Tar Heels rotated Coleman Bryson, who has started next to Smith for several weeks, Peyton Waters, who was coming back from injury, and Javion Butts. SI also wanted to see four-star freshman Jakob Weatherspoon. Brian Belichick coached the secondary before taking over the defensive calls, so this is his group. Ade Willie, a Michigan State transfer, and Tre Miller are out.</p><p>Carolina allows 226.9 passing yards a game. Through ten games opponents completed 64.4 percent of their passes at 6.5 yards an attempt and averaged 1.4 touchdown passes. Those are fine numbers. The trouble comes against offenses that stress the back end with movement and explosive plays: Notre Dame, Syracuse and Miami scored 37, 31 and 38 against UNC, and all three won.</p><p>State's secondary has given up more, 234.7 a game, nearly eight more than Carolina. Jackson Vick and Jaren Sensabaugh have two interceptions each, the team lead. State has allowed 30 or more points in seven of 11 games, which says something about the secondary, though a thin pass rush and an offense that couldn't hold leads share the blame. Safeties Ronnie Royal III and Tristan Teasdell and nickel Isaiah Crowell are out this week, so the back end is thin. I don't know State's starting defensive backs well enough to grade them.</p><p>UNC has the better numbers and the better ball-hawk. Carolina's depth is thin with Willie and Miller out, but State's is thinner.</p></section>
+<section id="special-teams" class=""><div class="sec-head"><span class="num">11</span><h2>Special teams</h2></div><p>State has the one specialist who is clearly reliable. Kanoah Vinesett has 69 points this season on 10 field goals and a perfect 39 of 39 on extra points. Over 36 games since 2023 he is 33 of 44 on field goals (75 percent) and 122 of 123 on extra points, 221 career points. Carolina's kicker, Rece Verhoff, missed a 39-yarder in the third quarter against Louisville, a game the Tar Heels lost by two. I don't have his season percentage.</p><p>UNC's punter, Jacob Horvath, is out. For a team that lives on field position that's a real loss, and I don't know who replaces him. I don't have net punting or return averages for either team. Carolina has the cleaner penalty profile, 40.5 yards a game to 49.3, and the game is likely to be close enough for field position and one kick to matter. Goebbel runs State's special teams as well as the team.</p><p>State has the edge, between Vinesett and Carolina's missing punter. If this comes down to a field goal in the fourth quarter, I'd rather have his leg.</p></section>
+<section id="where-unc-should-target" class=""><div class="sec-head"><span class="num">12</span><h2>Where UNC should target</h2></div><p>The easiest place to attack is State's defense, which has given up points all year. It has allowed 30 or more seven times in 11 games, going 1-6 in them, and 29.2 a game against FBS opponents. Carolina has hit 30 against a power-conference team only twice, so it isn't automatic, but the offense put up 581 yards last week and 460 of them came from a freshman making his first start. The job is to finish drives. UNC turned 581 yards into 24 points at Virginia and 293 yards into 14 against Louisville. Three touchdowns and a field goal won't beat this defense.</p><p>With Keenan Jackson, two tight ends, two safeties and the nickel out, State's pass defense has fewer bodies than usual, and it already allows 234.7 yards a game. If Burgess and Shipp can win against backups, UNC can score without leaning on the run. State's line is missing two players too, which helps a Carolina pass rush that is thin but still has Lewis and Harvey.</p><p>The quarterback run game is the other target. State's defense has had trouble with mobile quarterbacks since the opener, when Virginia ran 57 times for 258 yards and Beau Pribula carried 15 times for 110 in a 34-8 win. That was Doeren's staff and Eliot's defense, and both are gone, so it's fair to ask whether anything has been fixed. Burgess ran for 106 last week, and through ten games Carolina averaged 3.7 a carry. A package of keepers and read plays can give a three-back rotation a numbers advantage in the box.</p><p>Win early downs. State's defense is at its best on third down, where opponents convert 35.4 percent. The way to beat a good third-down defense is to avoid long third downs, which means moving the chains on first and second down with the run and with Shipp off play-action. I couldn't find Carolina's own third-down rate.</p><p>Get to Bailey without giving him the middle of the field. State's line has allowed 21 sacks, 1.9 a game, and it's down two linemen. Bailey has completed 70 percent of his passes against UNC, so blitzing recklessly isn't the answer. Rush four, keep the safeties sound and make him hold the ball.</p><p>Turnovers matter. Carolina is minus-five and State is minus-three, and whoever wins that margin probably wins the game. Smith's three interceptions are UNC's best chance at a takeaway, and State has given it away at bad moments all year, from the Vanderbilt fumble to Bailey's interception in the opener.</p><p>And win the fourth quarter. Both teams have been outscored by nearly the same margin there, State 86-68 and UNC 87-68, and both have dropped three games by a few points. The Tar Heels, at home and with the cleaner penalty record, should have the advantage.</p></section>
+<section id="where-unc-should-be-concerned" class=""><div class="sec-head"><span class="num">13</span><h2>Where UNC should be concerned</h2></div><p>Start with the streak. State has won five straight, and last year wasn't close. By the official box score the Wolfpack outgained Carolina 386 yards to 265, ran for 185 to UNC's 70, had 27 first downs to 20 and converted all four of its fourth-down tries. UNC was flagged 11 times for 129 yards. Gio Lopez, now at Wake Forest, left in the third quarter with an ankle injury, which explains some of it, and Wilson's four rushing touchdowns explain a lot of the rest. The rosters have turned over, but both sides remember that night.</p><p>Then the front. Carolina's defensive line is down five players, which gives State's run game the matchup it wants: an offense that has run for about 125 yards a game outside Richmond against a front allowing 151.2. Scott being out hurts State's depth, but Gause is healthy, Wilson isn't on the report and Bailey can run. Punter Jacob Horvath is out too, and in a game that may turn on field position an unknown replacement is a risk. Smith, Hall and Thurman are questionable. I'm assuming they all play, and a miss by any of them would hurt.</p><p>The quarterback is a concern as well. If Burgess starts, it's a freshman's first home start with a bowl bid on the line. If Edwards plays through the injury, the offense may lose the mobility that produced 106 rushing yards last week. Either way Carolina is minus-five in turnover margin, and the last pass of the Louisville game was an interception.</p><p>Carolina's scoring is the other thing. The Tar Heels average 25.6 points. State's offense without Richmond averages 24.6, so a 24-20 game is a real outcome, and in that kind of game a missed field goal like Verhoff's 39-yarder against Louisville decides it. UNC has lost three games by three or fewer, and I wouldn't assume the next close one breaks differently.</p><p>Short yardage deserves attention. Wilson has eight touchdowns on 46 carries, a score about every six carries, and he ran for four against this team last year. I don't have Carolina's goal-line numbers, but if the front is thin, that's where it shows.</p><p>Emotion matters too. State's interim staff has no job security to protect and a bowl to win, and the Wolfpack's last two wins at Kenan ended with a flag planted on the UNC logo, which started a postgame brawl in 2024. Carolina is the more disciplined team by the numbers, 40.5 penalty yards a game to State's 49.3, but it just ended a game in a brawl and lost a starter for a half because of it. Another fight Saturday would help nobody.</p><p>Finally, closing. Carolina has led or been within a score late in several games and lost them. Syracuse, Miami and Louisville all went against the Tar Heels by three points or fewer. If it's close at the end, the pattern says to worry.</p></section>
+<section id="how-i-think-the-game-breaks-down" class=""><div class="sec-head"><span class="num">14</span><h2>How I think the game breaks down</h2></div><p>I expect a close game decided in the last ten minutes, with stat sheets that look more alike than the last five years of results suggest. Both teams throw for about 244 yards a game, State's rushing edge mostly disappears without Richmond, both are minus on turnovers, and both get outscored in the fourth quarter. The separation will come from a handful of plays.</p><p>The first quarter should be a feeling-out period. Carolina will try to run Hall, June and McGill and use Burgess on keepers, if he starts, to find the rhythm it didn't have for most of October. State will lean on Bailey in the short passing game and on Gause. I expect each side to score once, and I think Carolina's first scoring drive ends in a field goal, because that's been the pattern. State's defense is strong on third down, and the Tar Heels have struggled to turn yards into touchdowns.</p><p>The second quarter is where Carolina's preparation shows. If UNC gets a touchdown and a field goal and State gets a touchdown, the Tar Heels go to the locker room down a point, which is where they want to be. The danger is a short-yardage touchdown from Wilson or a turnover that swings field position. Halftime in my head: State 14, UNC 13.</p><p>The third quarter belongs to adjustments. State's staff has four games together and Carolina's defense has played a full season. I think UNC's offense has the edge, because Burgess gives it something State has seen on tape for one game and the Wolfpack's front has to account for the quarterback. I have Carolina scoring a touchdown to go up 20-14 and State answering to take a 21-20 lead into the fourth.</p><p>The fourth quarter is where both teams have lost games, and where I think this one gets decided. State scores again early and goes up 28-20. Carolina answers with a touchdown to cut it to one, then drives for the winning field goal with a couple of minutes left, and State's last possession ends without points. That's three touchdowns and three field goals for Carolina against four touchdowns for State, and a kicker who missed from 39 yards two weeks ago becomes the most important player on the field. I see the irony, since kicking is where State has the edge.</p><p>The Thursday report shapes the script. With Carolina's line down five, I expect State to run more than its season numbers suggest, with Gause and Wilson in short yardage and Bailey keeping the ball on scrambles. That's part of why I have the Wolfpack scoring four touchdowns. With State missing Jackson, Scott and two tight ends, I don't have it doing much more than that, and 28 points is a lot for this group. It runs ahead of the 24.6 State has scored per game outside Richmond. The reason I'm still there is Carolina's front, which is short on bodies.</p><p>Several things would break the script. If Edwards starts and plays like the quarterback with a 3-to-1 touchdown-to-interception ratio, the offense is steadier but less explosive, and State's 3-4 front has a simpler picture to defend. If Smith and Hall are both ruled out, the Tar Heels get thinner on both sides of the ball. And if the turnover margin lands beyond plus-or-minus two, the whole thing tilts, because neither team has been good enough to survive that.</p><p>The market expects a bigger Carolina margin than I do. At -5.5 with a 53.5 total, the implied score is about 29.5 to 24. My version has more points and a narrower margin, which fits both defenses' fourth-quarter troubles and the Wolfpack's habit of staying within a score late.</p></section>
+<section id="prediction-unc-30-nc-state-28" class="pick"><div class="sec-head"><span class="num">15</span><h2>Prediction: UNC 30, NC State 28</h2></div>
+      <div class="scoreboard">
+        <div class="sb-team unc"><span>UNC</span><b>30</b></div>
+        <div class="sb-mid">FINAL<br><small>my pick</small></div>
+        <div class="sb-team ncsu"><span>NC STATE</span><b>28</b></div>
+      </div>
+      <div class="betline"><span>Straight up: <b>UNC</b></span><span>Spread -5.5: <b>no cover</b></span><span>Total 53.5: <b>over by 4.5</b></span></div><p>I have North Carolina winning 30-28. Four things drive it. Carolina's offense has a ceiling it hasn't had before, thanks to Burgess's legs and 581 yards of evidence from last week. State's defense has allowed 30 or more points in seven of 11 games and 29.2 a game against FBS opponents. The Tar Heels are at home, with a bowl bid on the table and a five-game streak to end. And Thursday's report favors Carolina's passing game, since State is missing its top receiver, two tight ends, two safeties and its nickel.</p><p>The case against is real too, and the report adds to it: Carolina is missing five defensive linemen, its punter and two defensive backs. State has the quarterback who protects the ball better and keeps picking up yards with his legs, the better kicker, and the far better recent record in this series. Bailey has beaten UNC twice. Carolina has lost three games by three or fewer and has been outscored in the fourth quarter all year. If it comes down to who makes the last play, history favors the Wolfpack.</p><p>For betting context, 30-28 is a straight-up win and a non-cover. Carolina would win by two against a 5.5-point spread, and 58 total points would clear the 53.5 total by 4.5. It's a pick built on two defenses that haven't held leads and an offense on each side that can score. It also means I'm less confident in Carolina than the market is.</p><p>What would change my mind is Saturday morning's game-day report and the quarterback decision. Burgess starting with Hall and Smith active and no more losses on Carolina's line would move me toward a wider Carolina win. Hall or Smith out, Edwards starting at less than full health, and an early turnover would move me the other way.</p></section>
+
+  </article>
+
+</main>
+<footer>Stats are as published through Nov. 24, 2026. Figures I worked out myself are labeled in the text. About 5,828 words.</footer>
+
+<script>
+(function() {
+  var btn = document.getElementById('tg');
+  var vals = {
+    all: { pfu: 25.6, pfn: 29.0, pau: 23.8, pan: 26.5 },
+    fbs: { pfu: 24.7, pfn: 24.6, pau: 25.9, pan: 29.2 }
+  };
+  function set(mode) {
+    var v = vals[mode];
+    var mf = Math.max(v.pfu, v.pfn), ma = Math.max(v.pau, v.pan);
+    document.getElementById('pf-u').textContent = v.pfu.toFixed(1);
+    document.getElementById('pf-n').textContent = v.pfn.toFixed(1);
+    document.getElementById('pa-u').textContent = v.pau.toFixed(1);
+    document.getElementById('pa-n').textContent = v.pan.toFixed(1);
+    document.getElementById('pf-ub').style.width = (v.pfu / mf * 100) + '%';
+    document.getElementById('pf-nb').style.width = (v.pfn / mf * 100) + '%';
+    document.getElementById('pa-ub').style.width = (v.pau / ma * 100) + '%';
+    document.getElementById('pa-nb').style.width = (v.pan / ma * 100) + '%';
+    var rows = document.querySelectorAll('.row.pts');
+    rows[0].querySelector('.left').classList.toggle('win', v.pfu > v.pfn);
+    rows[0].querySelector('.right').classList.toggle('win', v.pfn > v.pfu);
+    rows[1].querySelector('.left').classList.toggle('win', v.pau < v.pan);
+    rows[1].querySelector('.right').classList.toggle('win', v.pan < v.pau);
+  }
+  btn.addEventListener('click', function() {
+    var on = btn.getAttribute('aria-pressed') === 'true';
+    btn.setAttribute('aria-pressed', String(!on));
+    btn.textContent = on ? 'Show FBS-only scoring' : 'Showing FBS-only scoring';
+    set(on ? 'all' : 'fbs');
+  });
+  var navEl = document.querySelector('nav.top div');
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.top a'));
+  var secs = links.map(function(a) { return document.getElementById(a.dataset.s); });
+  var cur = null, ticking = false;
+  function setOn(a) {
+    if (a === cur) return;
+    cur = a;
+    links.forEach(function(x) { x.classList.toggle('on', x === a); });
+    if (a) {
+      var l = a.offsetLeft - (navEl.clientWidth - a.offsetWidth) / 2;
+      navEl.scrollTo({ left: Math.max(0, l), behavior: 'smooth' });
+    }
+  }
+  function spy() {
+    ticking = false;
+    var best = null;
+    for (var i = 0; i < secs.length; i++) {
+      if (secs[i] && secs[i].getBoundingClientRect().top <= 110) best = links[i];
+    }
+    setOn(best);
+  }
+  window.addEventListener('scroll', function() {
+    if (!ticking) { ticking = true; requestAnimationFrame(spy); }
+  }, { passive: true });
+  links.forEach(function(a) {
+    a.addEventListener('click', function(ev) {
+      var el = document.getElementById(a.dataset.s);
+      if (!el) return;
+      ev.preventDefault();
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      history.replaceState(null, '', '#' + a.dataset.s);
+    });
+  });
+  spy();
+})();
+</script>
+</body>
+</html>
